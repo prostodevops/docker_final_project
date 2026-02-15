@@ -1,0 +1,24 @@
+# ============================================
+# Root .dockerignore
+# ============================================
+
+# Git
+.git
+.gitignore
+
+# Node modules (each service installs its own)
+node_modules
+
+# Documentation
+README.md
+TASK.md
+
+# Local scripts
+start.sh
+install-postgres.sh
+setup-postgres.sh
+
+# Docker files
+docker-compose.yml
+.env
+.dockerignore
